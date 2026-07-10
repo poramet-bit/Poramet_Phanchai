@@ -1,0 +1,6 @@
+{
+  "name": "3D Pixel Sprite Battle",
+  "description": "A 3D retro action game built with React Three Fiber featuring 2D billboard sprite characters, 8-directional controls, enemy waves, items, and an epic boss battle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
